@@ -1,1 +1,1 @@
-Need more help or have some other questions ? Visit our [discord server](https://discord.gg/Tek3w7Nq9z).
+Need some more help or have some other questions ? Visit our [discord server](https://discord.gg/Tek3w7Nq9z).
