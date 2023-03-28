@@ -3,12 +3,12 @@
 **1.** Download the latest version of the app & extract the files from the zip to a folder.
 
 **2.** Copy the path by clicking near the red arrow.
-It should look something like this `C:\Users\Rage\Downloads\KeydropAutocode-main`
+It should look something like this `C:\Users\Rage\Downloads\KeydropAutocode`
 ![Img for step 2](https://i.ibb.co/myR6LkQ/Group-1-10.png)
 
 **3.** Download the recommended Node.js version from [the official site.](https://nodejs.org/en)
 
-**4.** Open a command line (cmd) type cd followed by the path, for me its `cd C:\Users\Rage\Downloads\KeydropAutocode-main`
+**4.** Open a command line (cmd) type cd followed by the path, for me its `cd C:\Users\Rage\Downloads\KeydropAutocode`
 
 **5.** Type `npm install` and wait for it to finish.
 
