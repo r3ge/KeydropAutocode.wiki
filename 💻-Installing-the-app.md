@@ -18,3 +18,5 @@ A popup should appear. Press on the blue button named â€˜Export cookies as JSONâ
 That will trigger a download. A file called key-drop.com.cookies.json will be downloaded on your device. Place it in the cookies folder of the app.
 
 **7.** Double click on the run.bat file from the folder.
+
+**P.S** If you have any token invalid error check [this out](https://github.com/r3ge/KeydropAutocode#4-getting-bot-token==).
